@@ -1,0 +1,1 @@
+# spskopalamko_rk
